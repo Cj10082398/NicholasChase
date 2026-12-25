@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In Loving Memory of Nicholas Chase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ TOP NAVIGATION ============ -->
+  <nav class="nav">
+    <a href="#top" class="nav-name">Nicholas</a>
+    <ul>
+      <li><a href="#story">His Story</a></li>
+      <li><a href="#faith">Faith</a></li>
+      <li><a href="#gallery">Photos</a></li>
+      <li><a href="#timeline">Life</a></li>
+      <li><a href="#memories">Memories</a></li>
+    </ul>
+  </nav>
+
+  <!-- Side dots (filled in by script.js from each section's data-label) -->
+  <nav class="dots" aria-label="Sections"></nav>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="slide hero" id="top" data-label="Home">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="motes" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal" style="--i:0">In Loving Memory</p>
+        <figure class="portrait photo reveal" style="--i:1">
+          <!-- PHOTO: main portrait -->
+          <img src="images/IMG_0016.JPG" alt="Portrait of Nicholas Chase">
+          <span class="photo-label">Main portrait</span>
+        </figure>
+        <h1 class="reveal" style="--i:2">Nicholas Chase</h1>
+        <p class="dates reveal" style="--i:3">June 12, 1995 <span class="dash"></span> August 6, 2013</p>
+        <!-- You can swap this scripture for his favorite -->
+        <blockquote class="hero-quote reveal" style="--i:4">
+          &ldquo;But there is a resurrection, therefore the grave hath no victory, and the sting of death is swallowed up in Christ.&rdquo;
+          <cite>Mosiah 16:8</cite>
+        </blockquote>
+      </div>
+      <a href="#story" class="scroll-cue" aria-label="Scroll to next section"><span></span></a>
+    </section>
+
+    <!-- ============ 2. HIS STORY ============ -->
+    <section class="slide story" id="story" data-label="His Story">
+      <div class="slide-inner story-grid">
+        <figure class="photo story-photo reveal" style="--i:0">
+          <!-- PHOTO: story photo -->
+          <img src="images/IMG_0012.JPG" alt="A mother smiling at her newborn baby">
+          <span class="photo-label">Story photo</span>
+        </figure>
+        <div class="story-text">
+          <p class="numeral reveal" style="--i:1">I</p>
+          <h2 class="reveal" style="--i:2">His Story</h2>
+          <div class="rule reveal" style="--i:3"></div>
+          <p class="reveal" style="--i:4">[This section is for a summary of his life events.]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. TESTIMONY ============ -->
+    <section class="slide dark testimony" id="testimony" data-label="Testimony">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="slide-inner center">
+        <div class="big-quote reveal" style="--i:0" aria-hidden="true">&ldquo;</div>
+        <p class="band-label reveal" style="--i:1">His Testimony</p>
+        <p class="band-quote reveal" style="--i:2">[This section is for his testimony.]</p>
+        <span class="signature reveal" style="--i:3">&mdash; Nicholas</span>
+      </div>
+    </section>
+
+    <!-- ============ 4. A LIFE OF FAITH ============ -->
+    <section class="slide faith" id="faith" data-label="Faith">
+      <div class="slide-inner center">
+        <p class="numeral reveal" style="--i:0">II</p>
+        <h2 class="reveal" style="--i:1">A Life of Faith</h2>
+        <div class="rule reveal" style="--i:2"></div>
+        <p class="section-intro reveal" style="--i:3">&ldquo;When ye are in the service of your fellow beings ye are only in the service of your God.&rdquo; <cite>Mosiah 2:17</cite></p>
+
+        <div class="faith-grid">
+          <article class="faith-card reveal" style="--i:4">
+            <div class="faith-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M32 16c-6-4-14-5-22-4v36c8-1 16 0 22 4 6-4 14-5 22-4V12c-8-1-16 0-22 4z"/>
+                <path d="M32 16v36"/>
+              </svg>
+            </div>
+            <h3>Favorite Scripture</h3>
+            <p class="fav-text">[This section is for his favorite scripture.]</p>
+          </article>
+
+          <article class="faith-card reveal" style="--i:5">
+            <div class="faith-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M24 46V14l26-6v32"/>
+                <ellipse cx="18" cy="46" rx="6" ry="5"/>
+                <ellipse cx="44" cy="40" rx="6" ry="5"/>
+                <path d="M24 22l26-6"/>
+              </svg>
+            </div>
+            <h3>Favorite Hymn</h3>
+            <p class="fav-text">[This section is for his favorite hymn.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALLERY ============ -->
+    <section class="slide gallery-slide" id="gallery" data-label="Photos">
+      <div class="slide-inner center">
+        <p class="numeral reveal" style="--i:0">III</p>
+        <h2 class="reveal" style="--i:1">Cherished Moments</h2>
+        <p class="section-intro reveal" style="--i:2">[This section is for a short introduction to the photos.]</p>
+        <!-- PHOTOS: to add another, copy one <figure> line and change the file name. -->
+        <div class="gallery">
+          <figure class="photo tile"><img src="images/IMG_0005.JPG" alt="Two young children riding bikes" loading="lazy"><span class="photo-label">IMG_0005</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0019.JPG" alt="Nicholas pushing a shopping cart" loading="lazy"><span class="photo-label">IMG_0019</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0010.JPG" alt="Three siblings dressed up, sitting on the stairs" loading="lazy"><span class="photo-label">IMG_0010</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_6530.JPG" alt="Three brothers in matching plaid shirts on the stairs" loading="lazy"><span class="photo-label">IMG_6530</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_6531.JPG" alt="Three brothers in white shirts" loading="lazy"><span class="photo-label">IMG_6531</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0003.JPG" alt="Riding a horse in the mountains" loading="lazy"><span class="photo-label">IMG_0003</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0023.JPG" alt="Standing in front of a fountain" loading="lazy"><span class="photo-label">IMG_0023</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0055.JPG" alt="Tubing on the lake with his brothers" loading="lazy"><span class="photo-label">IMG_0055</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0056.JPG" alt="Eagle Scout photo" loading="lazy"><span class="photo-label">IMG_0056</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0002.JPG" alt="Graduation day" loading="lazy"><span class="photo-label">IMG_0002</span><figcaption>[Caption]</figcaption></figure>
+          <figure class="photo tile"><img src="images/IMG_0026.JPG" alt="Family photo on the beach" loading="lazy"><span class="photo-label">IMG_0026</span><figcaption>[Caption]</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. TIMELINE ============ -->
+    <section class="slide timeline-slide" id="timeline" data-label="Life">
+      <div class="slide-inner center">
+        <p class="numeral reveal" style="--i:0">IV</p>
+        <h2 class="reveal" style="--i:1">A Life Well Lived</h2>
+        <div class="rule reveal" style="--i:2"></div>
+        <ol class="timeline">
+          <li class="reveal" style="--i:3"><div class="tl-card"><span class="year">1995</span><h3>Born</h3><p>June 12, 1995</p></div></li>
+          <li class="reveal" style="--i:3.5"><div class="tl-card"><span class="year">[Year]</span><h3>[Life event]</h3><p>[A short description of this event.]</p></div></li>
+          <li class="reveal" style="--i:4"><div class="tl-card"><span class="year">[Year]</span><h3>[Life event]</h3><p>[A short description of this event.]</p></div></li>
+          <li class="reveal" style="--i:4.5"><div class="tl-card"><span class="year">[Year]</span><h3>[Life event]</h3><p>[A short description of this event.]</p></div></li>
+          <li class="reveal" style="--i:5"><div class="tl-card"><span class="year">[Year]</span><h3>[Life event]</h3><p>[A short description of this event.]</p></div></li>
+          <li class="reveal" style="--i:5.5"><div class="tl-card"><span class="year">2013</span><h3>Returned Home</h3><p>August 6, 2013</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 7. PLAN OF HAPPINESS ============ -->
+    <section class="slide dark plan" id="plan" data-label="Plan of Happiness">
+      <div class="stars faint" aria-hidden="true"></div>
+      <div class="sunrise" aria-hidden="true"></div>
+      <div class="slide-inner center">
+        <p class="band-label reveal" style="--i:0">The Plan of Happiness</p>
+        <blockquote class="reveal" style="--i:1">
+          &ldquo;The spirits of those who are righteous are received into a state of happiness, which is called paradise, a state of rest, a state of peace, where they shall rest from all their troubles and from all care, and sorrow.&rdquo;
+          <cite>Alma 40:12</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 8. MEMORIES ============ -->
+    <section class="slide memories-slide" id="memories" data-label="Memories">
+      <div class="slide-inner center">
+        <p class="numeral reveal" style="--i:0">V</p>
+        <h2 class="reveal" style="--i:1">Memories We Hold Dear</h2>
+        <p class="section-intro reveal" style="--i:2">[This section is for memories and messages from people who knew him.]</p>
+        <div class="memories">
+          <article class="memory reveal" style="--i:3"><p>[A memory or message.]</p><span>&mdash; [Name]</span></article>
+          <article class="memory reveal" style="--i:3.5"><p>[A memory or message.]</p><span>&mdash; [Name]</span></article>
+          <article class="memory reveal" style="--i:4"><p>[A memory or message.]</p><span>&mdash; [Name]</span></article>
+          <article class="memory reveal" style="--i:4.5"><p>[A memory or message.]</p><span>&mdash; [Name]</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. CLOSING ============ -->
+    <section class="slide dark closing" id="closing" data-label="Until We Meet Again">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="slide-inner center">
+        <div class="temple-art reveal" style="--i:0" aria-hidden="true">
+          <svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+            <circle class="halo" cx="100" cy="92" r="58" />
+            <path d="M100 8v10"/>
+            <path d="M97 20h6l3 26h-12z"/>
+            <path d="M90 46h20v14H90z"/>
+            <path d="M58 70l6-16 6 16"/><path d="M130 70l6-16 6 16"/>
+            <path d="M84 60h32v10H84z"/>
+            <path d="M52 70h96v70H52z"/>
+            <path class="door" d="M92 140v-22a8 8 0 0 1 16 0v22"/>
+            <path d="M64 90v14M76 90v14M124 90v14M136 90v14"/>
+            <path d="M20 140h160"/>
+          </svg>
+        </div>
+        <h2 class="reveal" style="--i:1">Until We Meet Again</h2>
+        <p class="closing-scripture reveal" style="--i:2">&ldquo;I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.&rdquo;</p>
+        <cite class="reveal" style="--i:3">John 11:25</cite>
+      </div>
+      <footer class="footer">
+        <p>In loving memory of Nicholas Chase &middot; 1995 &ndash; 2013</p>
+        <p class="footer-sub">Forever in our hearts</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- Lightbox for enlarging gallery photos -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav prev" aria-label="Previous photo">&#8249;</button>
+    <img src="" alt="">
+    <button class="lightbox-nav next" aria-label="Next photo">&#8250;</button>
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
